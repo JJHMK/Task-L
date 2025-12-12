@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Etusivu - Tehokkaat työkalut Oy</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-800 flex flex-col min-h-screen">
+  
+  <header class="bg-white shadow-sm">
+    <div class="max-w-7xl mx-auto flex flex-wrap justify-between items-center p-4">
+      <a href="index.html" class="text-2xl font-bold text-blue-600">Tehokkaat työkalut Oy</a>
+      <nav class="space-x-4 md:space-x-6 text-lg mt-2 md:mt-0">
+        <a href="index.html" class="font-bold text-blue-600 border-b-2 border-blue-600 transition">Etusivu</a>
+        <a href="catalog.html" class="hover:text-blue-600 transition">Tuotteemme</a>
+        <a href="order.html" class="hover:text-blue-600 transition">Tilaa Nyt</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-grow">
+    <section class="max-w-7xl mx-auto px-4 py-20 text-center">
+      <h2 class="text-4xl font-extrabold mb-4">Vuokraa työkalut nopeasti ja helposti päiväksi!</h2>
+      <p class="text-lg text-gray-600 mb-8">Laadukkaita työkaluja jokaiselle projektille – ilman omistamisen kustannuksia.</p>
+      <a href="catalog.html" class="px-6 py-3 bg-blue-600 text-white rounded-xl shadow hover:bg-blue-700">Selaa työkaluja</a>
+    </section>
+
+    <section id="products" class="bg-white py-16">
+      <div class="max-w-7xl mx-auto px-4">
+        <h3 class="text-3xl font-bold mb-10 text-center">Vuokrattavat työkalut</h3>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+          
+          <div class="bg-gray-100 p-6 rounded-2xl shadow">
+            <img src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSM30IhNZPl3eJjXuX8XvJGXYmgfmBkGCoYV7br6svqm_iT7UTMjiXr8KLDKKVOB3D57sdsbb56dk84Ab-DbxyeoTU0UR7aSRBSTzCorcZTCIaUjR6dCvNNa__-MQFkjLCpm9swTJZtIQ&usqp=CAc" class="rounded-xl mb-4 h-40 w-full object-cover" alt="Akkuporakone">
+            <h4 class="text-xl font-semibold mb-2">Akkuporakone</h4>
+            <p class="text-gray-600 mb-4">Tehokas ja monipuolinen poraukseen ja ruuvaukseen. Makita hoitaa!</p>
+            <span class="font-bold">10€/päivä</span>
+          </div>
+
+          <div class="bg-gray-100 p-6 rounded-2xl shadow">
+            <img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSdrhQslfFr5XF92bUXg_xm1166YU1J7-noXRGX_O8HvRUdffK-WgQZ6Wjb2vn_yzwst59FgjXfFJ0gyiN6APBED6_NN9O92xjtAPcHweaXCvz88iwlwKBL2Or3VHPqy2JAIfEHfYyaRyI&usqp=CAc" class="rounded-xl mb-4 h-40 w-full object-cover" alt="Sirkkeli">
+            <h4 class="text-xl font-semibold mb-2">Sirkkeli</h4>
+            <p class="text-gray-600 mb-4">Tarkkaan puuntyöstöön ja puun leikkuuseen. Raksamiehen unelma!</p>
+            <span class="font-bold">15€/päivä</span>
+          </div>
+
+          <div class="bg-gray-100 p-6 rounded-2xl shadow">
+            <img src="https://cdn.verk.net/kuvastin/w:816/h:510/rt:fit/q:80/ex:1/sh:0.5/plain/images/70/2_681625-2134x4000.jpg" class="rounded-xl mb-4 h-40 w-full object-cover" alt="Painepesuri">
+            <h4 class="text-xl font-semibold mb-2">Painepesuri</h4>
+            <p class="text-gray-600 mb-4">Puhdistaa pihat, terassit ja ajoväylät tehokkaasti.</p>
+            <span class="font-bold">20€/päivä</span>
+          </div>
+        </div>
+        <div class="text-center mt-10">
+          <a href="catalog.html" class="px-6 py-3 bg-blue-600 text-white rounded-xl shadow hover:bg-blue-700">Katso koko katalogi</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="max-w-7xl mx-auto px-4 py-20">
+      <h3 class="text-3xl font-bold text-center mb-12">Miksi valita meidät?</h3>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-10 text-center">
+        <div class="p-6 bg-white rounded-2xl shadow">
+          <h4 class="text-xl font-semibold mb-2">Laadukkaat työkalut</h4>
+          <p class="text-gray-600">Kaikki työkalumme tarkastetaan ennen vuokrausta.</p>
+        </div>
+        <div class="p-6 bg-white rounded-2xl shadow">
+          <h4 class="text-xl font-semibold mb-2">Nopea varaus</h4>
+          <p class="text-gray-600">Varaa haluamasi työkalut muutamalla klikkauksella.</p>
+        </div>
+        <div class="p-6 bg-white rounded-2xl shadow">
+          <h4 class="text-xl font-semibold mb-2">Edulliset hinnat</h4>
+          <p class="text-gray-600">Säästät verrattuna työkalujen ostamiseen.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="bg-gray-100 py-20">
+      <div class="max-w-5xl mx-auto px-4 text-center">
+        <h3 class="text-3xl font-bold mb-6">Tietoa meistä</h3>
+        <p class="text-gray-700 text-lg">Tehokkaat työkalut on moderni työkaluvuokrauspalvelu, jonka tavoitteena on tehdä rakentamisesta, korjaamisesta ja kotiprojekteista helpompaa ja edullisempaa. Tarjoamme vain laadukkaita ja testattuja työkaluja.</p>
+      </div>
+    </section>
+
+    <section class="text-center py-20">
+      <h3 class="text-3xl font-bold mb-4">Valmiina aloittamaan projektisi?</h3>
+      <p class="text-gray-600 mb-6">Vuokraa tarvitsemasi työkalut nopeasti ja turvallisesti.</p>
+      <a href="order.html" class="px-6 py-3 bg-blue-600 text-white rounded-xl shadow hover:bg-blue-700">Aloita vuokraus</a>
+    </section>
+  </main>
+
+  <footer class="bg-white shadow-inner py-6 text-center text-gray-600 mt-auto">
+    © 2025 Tehokkaat työkalut Oy — Kaikki oikeudet pidätetään
+  </footer>
+</body>
+</html>
